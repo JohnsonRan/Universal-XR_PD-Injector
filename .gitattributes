@@ -1,0 +1,7 @@
+# Preserve EasyEDA's native LF line endings across Git checkouts.
+hardware/easyeda/**/*.eprj3 text eol=lf
+hardware/easyeda/**/*.esch2 text eol=lf
+hardware/easyeda/**/*.ecfg text eol=lf
+hardware/easyeda/**/*.evar text eol=lf
+hardware/easyeda/**/*.epcb2 text eol=lf
+hardware/easyeda/**/*.epan2 text eol=lf

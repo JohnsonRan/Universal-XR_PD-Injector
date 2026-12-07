@@ -1,0 +1,20 @@
+# Local EasyEDA CLI cache & temporary artifacts
+.easyeda/
+
+# Local TI tool-generated images; keep the reproducible configuration in Git.
+/firmware/fullFlash/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Scratch / dry-run dumps
+hardware/*-dryrun*.json
+hardware/*-wired.json
+hardware/*-pins.json
+hardware/verified-parts-raw.json
