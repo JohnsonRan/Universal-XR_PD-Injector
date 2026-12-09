@@ -18,3 +18,4 @@ hardware/*-dryrun*.json
 hardware/*-wired.json
 hardware/*-pins.json
 hardware/verified-parts-raw.json
+*.epro2
